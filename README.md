@@ -6,7 +6,7 @@
 [![Express](https://img.shields.io/badge/Express_5-000000?style=for-the-badge&logo=express&logoColor=white)](https://expressjs.com/)
 [![MongoDB](https://img.shields.io/badge/MongoDB_Atlas-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)](https://mongodb.com/)
 
-> 🌐 **Live Demo**: [https://resume-maker-khaki-nine.vercel.app/](https://resume-maker-khaki-nine.vercel.app/)
+> 🌐 **Live Demo**: [https://resume-maker-khaki-nine.vercel.app/](https://ai-resume-interview-nine.vercel.app/login)
 
 An end-to-end, full-stack AI platform designed to craft ATS-optimized resumes, conduct proctored AI-driven mock interviews, predict interview readiness, and deliver personalized career development roadmaps.
 
